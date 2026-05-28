@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "target": "ES6",
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./*"],
+      "@/models/*": ["./mvc/models/*"],
+      "@/views/*": ["./mvc/views/*"],
+      "@/controllers/*": ["./mvc/controllers/*"],
+      "@/components/*": ["./mvc/views/components/*"],
+      "@/pages/*": ["./mvc/views/pages/*"],
+      "@/lib/*": ["./mvc/models/lib/*"],
+      "@/types/*": ["./mvc/models/types/*"],
+      "@/context/*": ["./mvc/models/context/*"],
+      "@/hooks/*": ["./mvc/models/hooks/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
